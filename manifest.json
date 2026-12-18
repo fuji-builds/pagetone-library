@@ -1,5 +1,5 @@
 {
-"built": "2026-12-18T06:35:58+00:00",
+"built": "2026-12-18T07:58:27+00:00",
 "se": {
 "a-a-milne_the-house-at-pooh-corner": {
 "bytes": 396857,
@@ -5345,7 +5345,7 @@
 "t": "The Autobiography of Benjamin Franklin",
 "w": 67919,
 "web": "https://standardebooks.org/ebooks/benjamin-franklin/the-autobiography-of-benjamin-franklin",
-"ww": false
+"ww": true
 },
 "tag": "se-01"
 },
@@ -6004,7 +6004,7 @@
 "t": "The Adventures of Pinocchio",
 "w": 41512,
 "web": "https://standardebooks.org/ebooks/carlo-collodi/the-adventures-of-pinocchio",
-"ww": false
+"ww": true
 },
 "tag": "se-01"
 },
@@ -6132,7 +6132,7 @@
 "t": "The Clue",
 "w": 62734,
 "web": "https://standardebooks.org/ebooks/carolyn-wells/the-clue",
-"ww": false
+"ww": true
 },
 "tag": "se-01"
 },
@@ -9651,7 +9651,7 @@
 "t": "The Worm Ouroboros",
 "w": 169615,
 "web": "https://standardebooks.org/ebooks/e-r-eddison/the-worm-ouroboros",
-"ww": false
+"ww": true
 },
 "tag": "se-01"
 },
@@ -9982,7 +9982,7 @@
 "t": "A Fighting Man of Mars",
 "w": 85456,
 "web": "https://standardebooks.org/ebooks/edgar-rice-burroughs/a-fighting-man-of-mars",
-"ww": false
+"ww": true
 },
 "tag": "se-01"
 },
@@ -10149,7 +10149,7 @@
 "t": "Pirates of Venus",
 "w": 60840,
 "web": "https://standardebooks.org/ebooks/edgar-rice-burroughs/pirates-of-venus",
-"ww": false
+"ww": true
 },
 "tag": "se-01"
 },
@@ -10205,7 +10205,7 @@
 "t": "Tarzan and the Golden Lion",
 "w": 80207,
 "web": "https://standardebooks.org/ebooks/edgar-rice-burroughs/tarzan-and-the-golden-lion",
-"ww": false
+"ww": true
 },
 "tag": "se-01"
 },
@@ -10539,7 +10539,7 @@
 "t": "The Moon Maid",
 "w": 124758,
 "web": "https://standardebooks.org/ebooks/edgar-rice-burroughs/the-moon-maid",
-"ww": false
+"ww": true
 },
 "tag": "se-01"
 },
@@ -10897,7 +10897,7 @@
 "t": "Kate Plus 10",
 "w": 50575,
 "web": "https://standardebooks.org/ebooks/edgar-wallace/kate-plus-10",
-"ww": false
+"ww": true
 },
 "tag": "se-01"
 },
@@ -11717,7 +11717,7 @@
 "t": "The Hoosier Schoolmaster",
 "w": 53127,
 "web": "https://standardebooks.org/ebooks/edward-eggleston/the-hoosier-schoolmaster",
-"ww": false
+"ww": true
 },
 "tag": "se-01"
 },
@@ -11744,7 +11744,7 @@
 "t": "The History of the Decline and Fall of the Roman Empire",
 "w": 1638387,
 "web": "https://standardebooks.org/ebooks/edward-gibbon/the-history-of-the-decline-and-fall-of-the-roman-empire",
-"ww": false
+"ww": true
 },
 "tag": "se-01"
 },
@@ -13622,7 +13622,7 @@
 "t": "A Little Princess",
 "w": 66815,
 "web": "https://standardebooks.org/ebooks/frances-hodgson-burnett/a-little-princess",
-"ww": false
+"ww": true
 },
 "tag": "se-01"
 },
@@ -18615,7 +18615,7 @@
 "t": "The Case of Charles Dexter Ward",
 "w": 44587,
 "web": "https://standardebooks.org/ebooks/h-p-lovecraft/the-case-of-charles-dexter-ward",
-"ww": false
+"ww": true
 },
 "tag": "se-01"
 },
@@ -20084,7 +20084,7 @@
 "t": "Short Fiction",
 "w": 170652,
 "web": "https://standardebooks.org/ebooks/herman-melville/short-fiction",
-"ww": false
+"ww": true
 },
 "tag": "se-01"
 },
@@ -23481,7 +23481,7 @@
 "t": "Pride and Prejudice",
 "w": 121713,
 "web": "https://standardebooks.org/ebooks/jane-austen/pride-and-prejudice",
-"ww": false
+"ww": true
 },
 "tag": "se-01"
 },
@@ -23847,7 +23847,7 @@
 "t": "Songs of the Cattle Trail and Cow Camp",
 "w": 26081,
 "web": "https://standardebooks.org/ebooks/john-a-lomax/songs-of-the-cattle-trail-and-cow-camp",
-"ww": true
+"ww": false
 },
 "tag": "se-01"
 },
@@ -25060,7 +25060,7 @@
 ],
 "w": 40386,
 "web": "https://standardebooks.org/ebooks/jonas-lie/short-fiction/various-translators",
-"ww": false
+"ww": true
 },
 "tag": "se-01"
 },
@@ -25109,6 +25109,7 @@
 "pg": [
 829
 ],
+"r": 36,
 "src": "se",
 "t": "Gulliver’s Travels",
 "w": 104348,
@@ -26983,7 +26984,7 @@
 "t": "The Wind in the Willows",
 "w": 58418,
 "web": "https://standardebooks.org/ebooks/kenneth-grahame/the-wind-in-the-willows",
-"ww": false
+"ww": true
 },
 "tag": "se-02"
 },
@@ -28001,6 +28002,7 @@
 "pg": [
 11
 ],
+"r": 1,
 "src": "se",
 "t": "Alice’s Adventures in Wonderland",
 "w": 27378,
@@ -30378,7 +30380,7 @@
 "t": "Wonderful Adventures of Mrs. Seacole in Many Lands",
 "w": 58782,
 "web": "https://standardebooks.org/ebooks/mary-seacole/wonderful-adventures-of-mrs-seacole-in-many-lands",
-"ww": false
+"ww": true
 },
 "tag": "se-02"
 },
@@ -30957,7 +30959,7 @@
 ],
 "w": 71930,
 "web": "https://standardebooks.org/ebooks/maurice-leblanc/the-secret-tomb/alexander-teixeira-de-mattos",
-"ww": false
+"ww": true
 },
 "tag": "se-02"
 },
@@ -31019,7 +31021,7 @@
 ],
 "w": 32770,
 "web": "https://standardebooks.org/ebooks/maurice-maeterlinck_georgette-leblanc/the-blue-bird/alexander-teixeira-de-mattos",
-"ww": false
+"ww": true
 },
 "tag": "se-02"
 },
@@ -31546,11 +31548,12 @@
 "pg": [
 25344
 ],
+"r": 42,
 "src": "se",
 "t": "The Scarlet Letter",
 "w": 83163,
 "web": "https://standardebooks.org/ebooks/nathaniel-hawthorne/the-scarlet-letter",
-"ww": false
+"ww": true
 },
 "tag": "se-02"
 },
@@ -33743,7 +33746,7 @@
 "t": "Armageddon 2419 A.D.",
 "w": 27156,
 "web": "https://standardebooks.org/ebooks/philip-francis-nowlan/armageddon-2419-a-d",
-"ww": false
+"ww": true
 },
 "tag": "se-02"
 },
@@ -33770,7 +33773,7 @@
 "t": "The Airlords of Han",
 "w": 29993,
 "web": "https://standardebooks.org/ebooks/philip-francis-nowlan/the-airlords-of-han",
-"ww": false
+"ww": true
 },
 "tag": "se-02"
 },
@@ -34542,7 +34545,7 @@
 ],
 "w": 58839,
 "web": "https://standardebooks.org/ebooks/rabindranath-tagore/my-reminiscences/the-macmillan-company",
-"ww": false
+"ww": true
 },
 "tag": "se-02"
 },
@@ -35329,7 +35332,7 @@
 "t": "Jack Keefe Stories",
 "w": 236884,
 "web": "https://standardebooks.org/ebooks/ring-lardner/jack-keefe-stories",
-"ww": false
+"ww": true
 },
 "tag": "se-02"
 },
@@ -35386,7 +35389,7 @@
 "t": "Poetry",
 "w": 20701,
 "web": "https://standardebooks.org/ebooks/ring-lardner/poetry",
-"ww": false
+"ww": true
 },
 "tag": "se-02"
 },
@@ -35874,7 +35877,7 @@
 "t": "Treasure Island",
 "w": 68058,
 "web": "https://standardebooks.org/ebooks/robert-louis-stevenson/treasure-island",
-"ww": false
+"ww": true
 },
 "tag": "se-02"
 },
@@ -36671,7 +36674,7 @@
 "t": "Short Fiction",
 "w": 226061,
 "web": "https://standardebooks.org/ebooks/saki/short-fiction",
-"ww": false
+"ww": true
 },
 "tag": "se-02"
 },
@@ -36699,7 +36702,7 @@
 "t": "Hudibras",
 "w": 86834,
 "web": "https://standardebooks.org/ebooks/samuel-butler-1612-1680/hudibras",
-"ww": false
+"ww": true
 },
 "tag": "se-02"
 },
@@ -39060,7 +39063,7 @@
 "t": "Essays",
 "w": 52301,
 "web": "https://standardebooks.org/ebooks/thomas-paine/essays",
-"ww": false
+"ww": true
 },
 "tag": "se-02"
 },
@@ -39114,7 +39117,7 @@
 "t": "The American Crisis",
 "w": 80216,
 "web": "https://standardebooks.org/ebooks/thomas-paine/the-american-crisis",
-"ww": false
+"ww": true
 },
 "tag": "se-02"
 },
@@ -40763,7 +40766,7 @@
 "t": "The Fire in the Flint",
 "w": 72058,
 "web": "https://standardebooks.org/ebooks/walter-white/the-fire-in-the-flint",
-"ww": false
+"ww": true
 },
 "tag": "se-02"
 },
@@ -40818,7 +40821,7 @@
 "t": "Poetry",
 "w": 6626,
 "web": "https://standardebooks.org/ebooks/wilfred-owen/poetry",
-"ww": false
+"ww": true
 },
 "tag": "se-02"
 },
@@ -43075,7 +43078,7 @@
 "t": "The Country Wife",
 "w": 34282,
 "web": "https://standardebooks.org/ebooks/william-wycherley/the-country-wife",
-"ww": false
+"ww": true
 },
 "tag": "se-02"
 },
